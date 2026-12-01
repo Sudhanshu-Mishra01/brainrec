@@ -16,7 +16,7 @@ fi
 
 APP="BrainRec.app"
 SIGN_ID="${SIGN_ID:--}"
-BUNDLE_ID="${BUNDLE_ID:-com.letscodebrain.brainrec}"
+BUNDLE_ID="${BUNDLE_ID:-com.vrixlabs.brainrec}"
 VERSION="${VERSION:-1.0}"
 BUILD_NUMBER="${BUILD_NUMBER:-1}"
 

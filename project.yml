@@ -6,7 +6,7 @@
 name: BrainRec
 
 options:
-  bundleIdPrefix: com.letscodebrain
+  bundleIdPrefix: com.vrixlabs
   createIntermediateGroups: true
   deploymentTarget:
     macOS: "14.0"
@@ -29,7 +29,7 @@ targets:
     settings:
       base:
         PRODUCT_NAME: BrainRec
-        PRODUCT_BUNDLE_IDENTIFIER: com.letscodebrain.brainrec
+        PRODUCT_BUNDLE_IDENTIFIER: com.vrixlabs.brainrec
         INFOPLIST_FILE: Resources/Info.plist
         GENERATE_INFOPLIST_FILE: NO
         CODE_SIGN_ENTITLEMENTS: Resources/BrainRec-AppStore.entitlements

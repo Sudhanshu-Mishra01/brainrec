@@ -28,7 +28,7 @@
     <key>NSHighResolutionCapable</key>
     <true/>
     <key>NSHumanReadableCopyright</key>
-    <string>Copyright © 2026 Let's Code Brain. All rights reserved.</string>
+    <string>Copyright © 2026 VrixLabs. All rights reserved.</string>
 
     <!-- The app uses no encryption of its own, so App Store Connect skips the export-compliance questions -->
     <key>ITSAppUsesNonExemptEncryption</key>

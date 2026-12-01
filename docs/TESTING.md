@@ -50,7 +50,7 @@ SANDBOX=1 ./build.sh
 open BrainRec.app
 ```
 Repeat tests 1–4 and 10. Extra checks for the sandbox:
-- Default save location is inside `~/Library/Containers/com.letscodebrain.brainrec/Data/Movies/BrainRec`
+- Default save location is inside `~/Library/Containers/com.vrixlabs.brainrec/Data/Movies/BrainRec`
 - Click **Choose…**, pick `~/Movies` → record → quit → reopen → the folder is still remembered and writable
 - **Relaunch BrainRec** button restarts the app and ⌃⌥R works afterwards
 

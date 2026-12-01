@@ -8,10 +8,20 @@ What only you can do: Apple account, signing, screenshots, hosting two web pages
 
 ---
 
-## Step 1 — Apple Developer Program (day 1)
-1. Go to developer.apple.com/programs/enroll and enroll as an **Individual** (needs an Apple ID with two-factor auth; $99 per year).
-2. Wait for approval (hours to ~2 days).
-3. If you plan to charge money later, also finish *App Store Connect → Business (Agreements, Tax, and Banking)*. Free apps skip this.
+## Step 1 — Apple Developer Program as an Organization (VrixLabs)
+BrainRec is published under **VrixLabs**, so enroll as an **Organization**, not as an Individual. The App Store then shows the
+company's legal name as the seller. This is the slowest step, so start it first and test the app while you wait.
+1. Get a **D-U-N-S number** for the legal entity (free from Dun & Bradstreet; Apple has a lookup tool at developer.apple.com/enroll/duns-lookup).
+   It can take days to a few weeks. The legal name and address must match the D-U-N-S record exactly.
+2. Have ready: the legal company name, a person with legal authority to sign for the company (this person becomes the **Account Holder**),
+   the public website (vrixlabs.com), a company e-mail on that domain (recommended), and a phone number Apple can call.
+3. Go to developer.apple.com/programs/enroll → choose **Organization**, sign in with an Apple ID that has two-factor authentication, and submit.
+   Apple verifies the details, sometimes by phone. Expect days to a few weeks. $99 per year.
+4. After approval, in *App Store Connect → Users and Access* give yourself the **Admin** or **App Manager** role if you are not the Account Holder.
+5. If you will charge money, finish *App Store Connect → Business (Agreements, Tax, and Banking)*. Free apps skip this.
+
+Google Play is not part of this: BrainRec is a macOS app and the Play Store only takes Android apps. Create the Play Console
+account when you have an Android app (organizations also need a D-U-N-S number there).
 
 ## Step 2 — Generate the Xcode project
 ```bash
@@ -27,18 +37,18 @@ In Xcode:
 4. **General** tab: Version `1.0`, Build `1`, Minimum deployment `macOS 14.0`, Category *Video*.
 5. Press ⌘R once to check it runs. If you get build errors, send them over.
 
-Bundle ID is `com.letscodebrain.brainrec`. Change it in `project.yml` if you want another one, and use the same one in App Store Connect. It cannot be changed after you create the app record.
+Bundle ID is `com.vrixlabs.brainrec` (vrixlabs.com written backwards). Change it in `project.yml` if you want another one, and use the same one in App Store Connect. It cannot be changed after you create the app record.
 
-## Step 3 — Publish two web pages
-- **Privacy policy**: put `docs/PRIVACY_POLICY.md` on letscodebrain.com (fill the bracketed items). Needed URL.
-- **Support page**: any page with your support email / contact form. Needed URL.
+## Step 3 — Publish two web pages on vrixlabs.com
+- **Privacy policy**: put `docs/PRIVACY_POLICY.md` on vrixlabs.com, for example `https://vrixlabs.com/brainrec/privacy` (fill the bracketed items). Needed URL.
+- **Support page**: for example `https://vrixlabs.com/brainrec/support`, with a support e-mail on your vrixlabs.com domain. Needed URL.
 
 ## Step 4 — Create the app in App Store Connect
 appstoreconnect.apple.com → **Apps → + → New App**
 - Platforms: **macOS**
 - Name: `BrainRec` (if it is taken, try `BrainRec Recorder` or `BrainRec – Screen & Face`)
 - Primary language: English (U.S.)
-- Bundle ID: `com.letscodebrain.brainrec` (appears after Xcode has registered it in step 2/6; if not, create it at developer.apple.com → Certificates, Identifiers & Profiles → Identifiers)
+- Bundle ID: `com.vrixlabs.brainrec` (appears after Xcode has registered it in step 2/6; if not, create it at developer.apple.com → Certificates, Identifiers & Profiles → Identifiers)
 - SKU: `brainrec-mac-1` (any unique text)
 
 Then fill the **App Information** and **version 1.0** pages with the text in "Listing copy" below.
@@ -71,7 +81,7 @@ private data or other brands' logos.
 On the **1.0** version page:
 - Select the build you tested
 - Screenshots, description, keywords, promotional text, support URL (below)
-- **Copyright**: `2026 Let's Code Brain`
+- **Copyright**: `2026 VrixLabs` (use the exact legal company name from your Apple account)
 - **App Review Information**: no sign-in needed; paste the review notes below; add your phone and e-mail
 
 Other pages:

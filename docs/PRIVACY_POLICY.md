@@ -1,11 +1,11 @@
 # BrainRec Privacy Policy
 
-*Fill in the two [BRACKETED] items, then publish this page on your website (for example letscodebrain.com/brainrec/privacy)
+*Fill in the two [BRACKETED] items, then publish this page on your website (for example vrixlabs.com/brainrec/privacy)
 and paste that URL into App Store Connect.*
 
 **Effective date:** [DATE OF PUBLICATION]
 
-BrainRec is a screen and camera recording app for macOS, published by Let's Code Brain ("we", "us").
+BrainRec is a screen and camera recording app for macOS, published by VrixLabs ("we", "us") — replace "VrixLabs" with the exact legal company name on your Apple Developer account.
 
 ## The short version
 BrainRec does not collect, store on our servers, transmit, sell or share any personal data. It does not connect to the internet.
